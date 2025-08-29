@@ -1,0 +1,48 @@
+@use '@carbon/react';
+
+@media (min-width: 42rem) {
+    .cds--grid--no-gutter {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
+
+.cds--content {
+    margin-top: 3rem;
+    background: var(--cds-background);
+}
+
+.my-custom-container{
+    width: 80%;
+}
+.cds--label {
+    font-weight: 600 !important;
+}
+
+.strength-bar-wrapper {
+  display: flex;
+  gap: 6px;
+  margin-top: 0.5rem;
+  padding-left: 0.1rem;
+}
+
+.strength-segment {
+  flex: 1;
+  height: 6px;
+  border-radius: 4px;
+  background-color: #e0e0e0; /* Gray 20 */
+  transition: background-color 0.3s ease;
+}
+
+/* Colors inspired by Carbon theme */
+.strength-segment.weak {
+  background-color: #da1e28; /* support-error */
+}
+
+.strength-segment.medium {
+  background-color: #f1c21b; /* support-warning */
+}
+
+.strength-segment.strong {
+  background-color: #24a148; /* support-success */
+}

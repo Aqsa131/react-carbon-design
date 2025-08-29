@@ -1,0 +1,6 @@
+@import '@carbon/styles/css/styles.css';
+@import "./global.scss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
